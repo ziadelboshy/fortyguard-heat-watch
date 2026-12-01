@@ -6,7 +6,7 @@ name: fortyguard-heat-watch
 services:
   n8n:
     # Docker Hub copy of the official image, pinned by version and digest; Dependabot proposes updates.
-    image: n8nio/n8n:2.47.4@sha256:56a3f0d56c2888b53ca7d89de4aa3de702888f33667c96a1f1d7118548f979e9
+    image: n8nio/n8n:3.4.1@sha256:95f4fabd308669b35761ccf5b0d0a63526da06135e7e44d19d14694dbfd340be
     container_name: heatwatch-n8n
     restart: unless-stopped
     ports:
